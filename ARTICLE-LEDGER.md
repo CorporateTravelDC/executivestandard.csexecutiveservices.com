@@ -92,6 +92,7 @@ bfd1c31b6aaa83bbae979122b0449ab0c2a85d2a56d620052a9e8d9379f288fb  2026-12-01  th
 27bb7f826f7df013e0b0a19be58aaf25957f1e5551cf615bcf7abe25eb370178  2026-09-08  the-tell-does-it-leave-with-the-person
 3b805b3d76862e6c955fbb512cf568aef7b5575a7cf2684392317e9826d9217a  2026-10-22  the-terminal-that-doesnt-stop-the-radio
 42342875b9d70be0dcdf0556c2f53c38ed6f27aac824d3619865363da41c10f6  2026-09-08  the-thing-you-didnt-know-to-look
+07746bf1d220c022b313c54dd2004366f8ccedecaaf54c1e0df00726b6396a6a  2026-12-01  the-vehicle-is-part-of-the-privacy-perimeter
 358c3f303521176fbdce4ac1a83071d0d18c78da5b4e34e986296e8c32ceb91e  2026-09-08  the-wager-settled
 6c21d5f445c8a9a730a0ebe4ca72de6f55559687c0fafc1c25d5786ab7885d21  2026-09-08  the-week-the-watch-went-dark
 d4434c17a9c4674bc2b7018b05ec1f640957103682600b6935f1dc1ce3634a54  2026-10-14  three-agents-one-signature
