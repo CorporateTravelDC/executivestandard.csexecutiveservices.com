@@ -84,6 +84,7 @@ ed4c6bfc8af506b6a49c5724e8aa0204522a334d5d3810f12c8316844e6e49eb  2026-11-22  th
 2e707e62ccffc74b7f7b8b9e79a44ee99fa002acb13b91857ef6d11c15080278  2026-09-08  the-machine-in-the-closet
 014a0fa96423c6f7528d5d587ed20e845fd2e3a26fc536ce89667e52a3571f90  2026-09-25  the-new-hire-you-dont-hand-the-keys
 6678b875cc3108ed413943480fb56179b6540c65d819954b861a57a0a36bcba5  2026-09-09  the-quiet-perimeter-tscm-digital-opsec
+bfd1c31b6aaa83bbae979122b0449ab0c2a85d2a56d620052a9e8d9379f288fb  2026-12-01  the-second-business-was-nearly-free
 99301347bf961abfa812356f7b8cf34def792e341a0c3711464d77563f7c6f9f  2026-09-08  the-squeeze-isnt-the-goal-its-the
 6bba4d0a98bccb0eec96502ba8c6b1e70208830fb733621c4db9f53ab13fa851  2026-10-19  the-switch-they-dont-need
 2b0adeec7d9cb8edb5b826d511fb39d9c64a951a8464cfaced05e612bad5ed7f  2026-12-01  the-system-that-keeps-up-with-you
