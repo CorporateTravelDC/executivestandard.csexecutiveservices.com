@@ -86,6 +86,7 @@ ed4c6bfc8af506b6a49c5724e8aa0204522a334d5d3810f12c8316844e6e49eb  2026-11-22  th
 6678b875cc3108ed413943480fb56179b6540c65d819954b861a57a0a36bcba5  2026-09-09  the-quiet-perimeter-tscm-digital-opsec
 99301347bf961abfa812356f7b8cf34def792e341a0c3711464d77563f7c6f9f  2026-09-08  the-squeeze-isnt-the-goal-its-the
 6bba4d0a98bccb0eec96502ba8c6b1e70208830fb733621c4db9f53ab13fa851  2026-10-19  the-switch-they-dont-need
+2b0adeec7d9cb8edb5b826d511fb39d9c64a951a8464cfaced05e612bad5ed7f  2026-12-01  the-system-that-keeps-up-with-you
 27bb7f826f7df013e0b0a19be58aaf25957f1e5551cf615bcf7abe25eb370178  2026-09-08  the-tell-does-it-leave-with-the-person
 3b805b3d76862e6c955fbb512cf568aef7b5575a7cf2684392317e9826d9217a  2026-10-22  the-terminal-that-doesnt-stop-the-radio
 42342875b9d70be0dcdf0556c2f53c38ed6f27aac824d3619865363da41c10f6  2026-09-08  the-thing-you-didnt-know-to-look
