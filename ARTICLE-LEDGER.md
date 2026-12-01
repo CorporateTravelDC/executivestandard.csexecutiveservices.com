@@ -104,5 +104,6 @@ c762b2e44ae2caeb8128eb72690afbd60026dbbbf7265915a8f759ec73306fd6  2026-09-08  wh
 8b9ced3aebf4f5fe8b7e005d8c0395f1dba2b2c70aad772325e7f1f8f430cb0e  2026-09-08  what-fifteen-years-teaches-that-no
 36375218b2d80fbffddfe16865456a61e4331e3a237d70723d3535a69f7b382d  2026-09-08  what-four-hundred-dollars-actually
 15e914ade1adec6369cf7f663f9e36a43f66b2bb081e9d5a968975d0a03dd134  2026-12-01  when-the-vehicle-leaves-your-sight
+040e8db3b5dd873081bdae089a38ca32d2bfe730e9eed79818189831aac02a37  2026-12-01  why-do-we-have-to-trust-you-dns
 474d95f5e0bd0174a66d4cd0802c25365858c5d55af4ca648ce2ed7ebdc12f4f  2026-12-01  your-infotainment-system-is-a-client-record
 ```
