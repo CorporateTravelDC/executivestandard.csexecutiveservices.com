@@ -75,6 +75,7 @@ e8c40d585294fc925cf4d09480691cd7191e0b61cf61dea366b163455aa9938d  2026-09-08  te
 0aa24f6d39544e25dada7bbf4ecccfed51dc6c2214664e3bff16f268b1b354fa  2026-10-21  teaser-the-button-i-dont-get-to-press
 60384bf93cf95dc4501d20a2a073bbae44436c757200a6e4191fe657f5acd6bc  2026-10-21  teaser-the-lock-that-didnt-care-i-was-right
 94db76e2d82f0b9e5f0b8bf58c0637278d5da8c6189735e47ae2aaef750b7516  2026-09-08  the-access-no-one-bothered-to-earn
+3e220e87e43b77cc59bd9ba347a55d2f35ce962349f3eb5f0da22e2d18fafbc2  2026-12-01  the-button-i-dont-get-to-press
 12c9f8cd1b058a582b1f627413dc727ca9e966090d6b6d95483a520fa53cec7a  2026-09-18  the-checkpoint-you-build-yourself
 8be9fe9ff37060ec41aaae45e7bafcd1db90a6dd7795bec357aeb8328917d3f0  2026-09-08  the-four-hundred-dollar-experiment
 79b91064f82c0e452130b4ae9f9d393e5b30c7ff9f69055408239eacd9f5e7fd  2026-11-22  the-free-fifteen
